@@ -7,14 +7,14 @@ To build the firmware, you can use different variants.
 - open Arduino IDE or Visual Studio Code - Platform IO IDE
 - ehe files required for both variants are in the `.\src` folder<br>
 
-### Variant 1)
+### Variant 1) Arduino IDE
 - open in `.\src\arduino-ide\cc1101_rf\ the file cc1101_rf.ino`
 - sometimes custom definitions in the `config.h` file may need to be adjusted
 - select your board and processor
 - compile the firmware and upload it to the uC
 - upload the file system and restart the uC
 
-### Variant 2)
+### Variant 2) Platform IO
 - select 'Open Folder' `.\src\platformio`
 - build your firmware in the “PROJECT TASKs” window<br>
 (if your uC is not there, create it specifically in the platformio.ini file)
