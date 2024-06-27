@@ -1,1 +1,1 @@
-Welcome to the cc1101_rf_Gateway wiki!
+Welcome to the rf_Gateway Wiki!
